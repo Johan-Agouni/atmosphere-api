@@ -6,4 +6,4 @@
  *
  * Example: const API_BASE_URL = 'https://atmosphere-api-production.up.railway.app';
  */
-const API_BASE_URL = window.ATMOSPHERE_API_URL || 'https://atmosphere-api-41xy.onrender.com';
+const API_BASE_URL = window.ATMOSPHERE_API_URL || 'https://atmosphere-api-y653.onrender.com';
