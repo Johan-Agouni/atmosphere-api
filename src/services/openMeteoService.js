@@ -35,15 +35,18 @@ class OpenMeteoService {
 
         try {
             const response = await axios.get(this.baseURL, {
-                params: {
-                    latitude: lat,
-                    longitude: lon,
-                    current:
-                        'temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m',
-                    timezone: 'auto',
-                },
-                timeout: this.timeout,
-            });
+    params: {
+        latitude: lat,
+        longitude: lon,
+        current:
+            'temperature_2m,relative_humidity_2m,precipitation,weather_code,wind_speed_10m',
+        timezone: 'auto',
+    },
+    headers: {
+        'User-Agent': 'AtmoSphere/1.0 (https://atmosphere-dashboard.vercel.app)'
+    },
+    timeout: this.timeout,
+});
 
             const data = response.data.current;
 
